@@ -2,9 +2,6 @@
 
 # 🏛️ Toplumsal Fren Sistemleri (Societal Braking Systems): Söğüt Ruhu
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > *"İnsanlar yasalarla yönetilmezler, insanlar ahlakla yönetilirler. Asıl olan hukukiliği aşan bir helalleşme ve ayıp kavramıdır. Her yasal olan helal değildir, her helal olan da ahlaki (ayıp dışı) değildir."*
 > **— Alev Alatlı**
 
